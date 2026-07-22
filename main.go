@@ -6,6 +6,8 @@ import (
 )
 
 func main() {
-	fmt.Println("Hello, World!")
-	config.Read()
+	myconfig := config.Read()
+	myconfig.SetUser("Steven")
+	myconfig = config.Read()
+	fmt.Println(*myconfig)
 }
